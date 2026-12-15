@@ -2,7 +2,8 @@ name: Refresh profile cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # Off the top of the hour: GitHub delays or drops scheduled runs at minute 0.
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,6 +13,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
 
 jobs:
   cards:
