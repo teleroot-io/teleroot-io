@@ -2,7 +2,7 @@
   "stats": [
     [
       "REPOSITORIES",
-      "6"
+      "7"
     ],
     [
       "STARS",
@@ -14,7 +14,7 @@
     ],
     [
       "COMMITS",
-      "26"
+      "28"
     ],
     [
       "PULL REQUESTS",
@@ -28,25 +28,25 @@
   "langs": [
     [
       "HTML",
-      64.1
+      62.5
     ],
     [
       "JavaScript",
-      15.8
+      15.4
     ],
     [
       "Python",
-      10.5
+      12.7
     ],
     [
       "TypeScript",
-      8.8
+      8.6
     ],
     [
       "CSS",
-      0.7
+      0.6
     ]
   ],
   "scope": "PUBLIC + PRIVATE",
-  "note": "incl. 4 private"
+  "note": "incl. 5 private"
 }
